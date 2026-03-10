@@ -1,0 +1,3 @@
+| Paper | Year | Notes |
+| :---: | :--: | :---: |
+| [Optimal r-Adaptive In-Timestep Remeshing for Elastodynamics](https://dl.acm.org/doi/10.1145/3731204) | 2025 | Section 4.3: Changing mesh discretization changes inertial term. Look at $\frac{1}{2} \left( \dot{x}^t \right)^T M(T) \dot{x}^t$ in the expansion. Since this term is effectively constant in fixed discretization simulations, we drop it.<br><br>Section 4.5: An alternate optimisation scheme, first optimise the discretization keeping positions fixed then advance positions by minimizing IP. |
